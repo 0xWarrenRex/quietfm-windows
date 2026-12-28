@@ -1,6 +1,9 @@
 # QuietFM · Windows x64
 
-[下载最新版本](https://github.com/0xWarrenRex/quietfm-windows/releases/latest) · 首次安装请下载 ZIP 并完整解压。此仓库用于分发 Windows 版本和签名更新。
+[首次安装 · 完整 ZIP](https://github.com/0xWarrenRex/quietfm-windows/releases/download/v0.3.8/QuietFM-Rust-0.3.8-win-x64.zip) · [更新记录](https://github.com/0xWarrenRex/quietfm-windows/releases/latest)
+
+完整安装包为 0.3.8。解压后运行 QuietFM.exe，点击铃铛即可升级到最新兼容版本。0.3.9 起可在设置里切换日间主题，外观按用户保存。
+
 
 
 完整解压至当前用户可写的文件夹，运行 QuietFM.exe。可以与旧版并存。媒体中心使用本机用户资料。首次使用可打开文件或添加媒体库，按分类绑定文件夹。仅移除索引不会删除原文件。目录按需读取，不在后台扫描整盘。
